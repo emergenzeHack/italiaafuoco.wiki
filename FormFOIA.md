@@ -1,4 +1,4 @@
-Invitiamo le persone a segnalarci se hanno fatto una richiesta FOIA per un comune, per ottenere il relaativo dataset dei catasti delle terre bruciate.
+Invitiamo le persone a segnalarci se hanno fatto una [richiesta FOIA](http://italiaafuoco.info/foia/) del dataset dei **catasti delle terre bruciate** di un comune.
 
 In questo modo altri utenti sapranno se per un dato comune è già stata fatta una richiesta ([qui l’elenco attuale](https://docs.google.com/spreadsheets/d/e/2PACX-1vQHIcaQrXHke2rFSGnydDo6dextEBaxrRL6lbSBNkR2OrQiKje25bOzv7cUsxiLQXSMwXqBkgL94y0W/pubhtml?gid=2018009333&single=true)).
 
